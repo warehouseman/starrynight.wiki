@@ -1,4 +1,3 @@
-Welcome to the starrynight wiki!
 
 ```
  git fetch upstream
@@ -6,5 +5,15 @@ Welcome to the starrynight wiki!
  git checkout master
 
  git merge upstream/master
+
+```
+
+
+```
+ git fetch upstream
+
+ git checkout develop
+
+ git merge upstream/develop
 
 ```
